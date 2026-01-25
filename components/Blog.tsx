@@ -2,6 +2,12 @@ import Link from "next/link";
 
 const posts = [
   {
+    title: "From Chatting to Programming: Treating Prompts as Reusable Software Assets",
+    date: "January 25, 2026",
+    excerpt: "Why editing a single prompt is superior to multi-turn conversations, and how to overcome LLM limitations through modular thinking.",
+    slug: "/blog/from-chatting-to-programming",
+  },
+  {
     title: "Understanding Large Language Models: A Beginner's Guide",
     date: "December 15, 2024",
     excerpt: "An introduction to how LLMs work, from tokenization to attention mechanisms, explained in simple terms.",
