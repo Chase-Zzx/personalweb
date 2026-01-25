@@ -2,31 +2,13 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
-    title: "AI-Powered Personal Assistant",
-    role: "Lead Developer",
-    date: "2024",
-    description: "A smart assistant that helps manage daily tasks using Large Language Models. Built with Next.js, Python, and OpenAI API.",
+    title: "Personal Portfolio Website",
+    role: "Full-Stack Developer",
+    date: "2025",
+    description: "A modern, minimalist personal website built with Next.js and Tailwind CSS. Features smooth scrolling, responsive design, and clean typography inspired by academic aesthetics.",
     links: [
-      { name: "Demo", url: "#", icon: ExternalLink },
-      { name: "Code", url: "#", icon: Github },
-    ],
-  },
-  {
-    title: "E-commerce Analytics Dashboard",
-    role: "Product Designer",
-    date: "2023",
-    description: "Designed and implemented a real-time analytics dashboard for e-commerce merchants to track sales and user behavior.",
-    links: [
-      { name: "Case Study", url: "#", icon: ExternalLink },
-    ],
-  },
-  {
-    title: "Smart Home Automation System",
-    role: "Contributor",
-    date: "2022",
-    description: "An open-source project focused on interoperability between different smart home devices using IoT protocols.",
-    links: [
-      { name: "Code", url: "#", icon: Github },
+      { name: "Live Site", url: "https://chase-zzx.github.io/personalweb", icon: ExternalLink },
+      { name: "Code", url: "https://github.com/Chase-Zzx/personalweb", icon: Github },
     ],
   },
 ];
@@ -40,7 +22,7 @@ export default function Projects() {
         <div className="space-y-12">
           {projects.map((project, index) => (
             <div key={index} className="flex flex-col md:flex-row md:items-start gap-4 md:gap-8">
-              {/* Date/Role Column - Optional, kept simple for now */}
+              {/* Date/Role Column */}
               <div className="md:w-1/4 pt-1">
                  <span className="block text-sm font-semibold text-gray-500 uppercase tracking-wider">{project.date}</span>
                  <span className="block text-base font-medium text-gray-700 mt-1">{project.role}</span>
@@ -74,4 +56,3 @@ export default function Projects() {
     </section>
   );
 }
-

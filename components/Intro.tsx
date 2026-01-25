@@ -12,15 +12,13 @@ export default function Intro() {
           
           <div className="text-[17px] leading-[1.6] text-gray-800 space-y-5 font-serif">
             <p>
-              I am an AI Product Manager and Developer, passionate about building products that solve real-world problems. 
-              Currently, I am focusing on <a href="#" className="text-blue-600 hover:underline font-medium">Generative AI</a> applications and Human-Computer Interaction.
+              I am an AI Product Manager and Computer Science graduate student, passionate about leveraging AI/ML to build innovative products. Currently focusing on Generative AI applications, RAG systems, and intelligent automation.
             </p>
             <p>
-              Previously, I worked at [Company Name] where I led the development of [Project Name]. 
-              I received my Master&apos;s degree in Computer Science from [University Name].
+              Previously, I worked as an AI Product Manager at <span className="font-medium">Tencent Advertising</span>, where I built an AIGC-powered intelligent agent for short-video creation from 0 to 1. Before that, I was at <span className="font-medium">Xingtubite</span>, developing a RAG-based intelligent Q&A assistant for operations and maintenance scenarios.
             </p>
             <p>
-              Besides my professional career, I enjoy photography, hiking, and contributing to open-source projects.
+              I will receive my Master&apos;s degree in Computer Science from <span className="font-medium">Barnard College, Columbia University</span> in 2026.
             </p>
           </div>
         </div>
