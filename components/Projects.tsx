@@ -2,13 +2,12 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
-    title: "Personal Portfolio Website",
+    title: "LecNotes.ai",
     role: "Full-Stack Developer",
     date: "2025",
-    description: "A modern, minimalist personal website built with Next.js and Tailwind CSS. Features smooth scrolling, responsive design, and clean typography inspired by academic aesthetics.",
+    description: "An AI-powered platform that transforms lecture slides into comprehensive study notes. Built with Next.js and integrated with LLM APIs for intelligent content analysis and professional formatting.",
     links: [
-      { name: "Live Site", url: "https://chase-zzx.github.io/personalweb", icon: ExternalLink },
-      { name: "Code", url: "https://github.com/Chase-Zzx/personalweb", icon: Github },
+      { name: "Visit Site", url: "https://lecnotesai.com", icon: ExternalLink },
     ],
   },
 ];

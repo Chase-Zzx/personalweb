@@ -18,7 +18,7 @@ export default function Intro() {
               Previously, I worked as an AI Product Manager at <span className="font-medium">Tencent Advertising</span>, where I built an AIGC-powered intelligent agent for short-video creation from 0 to 1. Before that, I was at <span className="font-medium">Xingtubite</span>, developing a RAG-based intelligent Q&A assistant for operations and maintenance scenarios.
             </p>
             <p>
-              I will receive my Master&apos;s degree in Computer Science from <span className="font-medium">Barnard College, Columbia University</span> in 2026.
+              I will receive my Master&apos;s degree in Computer Science from the <span className="font-medium">University of Michigan</span> in 2026.
             </p>
           </div>
         </div>
