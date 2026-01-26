@@ -7,8 +7,8 @@ export const content = {
       blog: "Blog",
     },
     intro: {
-      role: "I am Zhexi Zhu, a senior Computer Science student at the University of Michigan, minoring in Mathematics.",
-      tencent: "In Summer 2025, I worked at Tencent Advertising, leading the 0-to-1 build of 'Miaoxiaosi,' an intelligent Agent. I utilized ReAct and GraphRAG architectures to help merchants efficiently produce AIGC ad creatives. Additionally, I designed an automated 'Image-to-Video' workflow, effectively solving the pain point of video asset scarcity for merchants.",
+      role: "Senior Computer Science student at the University of Michigan, minoring in Mathematics.",
+      tencent: "In Summer 2025, I worked at Tencent Advertising, leading the 0-to-1 build of 'Miaoxiaosi,' an intelligent Agent. It is Tencent Ads' first personalized vertical Agent with creative analysis and generation capabilities, providing merchants with a one-stop solution for short video ad creation. Additionally, I designed an automated 'Image-to-Video' workflow, effectively solving the pain point of video asset scarcity for merchants.",
       xingtu_prefix: "In Summer 2024, I served as an AI Product Manager at ",
       xingtu_link: "Shanghai Starbit",
       xingtu_suffix: ", where I built an Agentic RAG intelligent assistant for IT operations. By designing multi-turn hierarchical retrieval strategies, I significantly optimized the accuracy of the system's responses.",
@@ -51,8 +51,8 @@ export const content = {
       blog: "博客",
     },
     intro: {
-      role: "我叫朱哲兮，目前是密歇根大学大四学生，主修计算机科学，辅修数学。",
-      tencent: "2025 年暑期，在腾讯广告部门负责“妙小思”智能 Agent 的 0-1 构建，利用 ReAct 与 GraphRAG 架构助力商家高效生产 AIGC 广告素材。同时，我设计了“图转视频”的自动化工作流，有效解决了商家视频素材匮乏的痛点。",
+      role: "密歇根大学大四学生，主修计算机科学，辅修数学。",
+      tencent: "2025 年暑期，在腾讯广告部门负责“妙小思”智能 Agent 的 0-1 构建，产品为腾讯广告首个具备素材分析、生成能力的个性化垂类Agent， 为商家提供一站式广告短视频创作解决方案。同时，我设计了“图转视频”的自动化工作流，有效解决了商家视频素材匮乏的痛点。",
       xingtu_prefix: "2024 年暑期，在",
       xingtu_link: "上海星图比特",
       xingtu_suffix: "担任 AI 产品经理，构建了一款面向运维场景的 Agentic RAG 智能助手，通过设计多轮分级检索策略显著优化了系统回答的准确性。",
