@@ -32,7 +32,7 @@ export default function Intro() {
         <div className="md:col-span-1">
           <div className="relative aspect-[3/4] w-full max-w-sm mx-auto md:mr-0 bg-gray-100 overflow-hidden rounded-lg shadow-sm">
              <Image 
-               src="/profile.png" 
+               src="/profile.jpg" 
                alt={t.name}
                fill 
                className="object-cover"
