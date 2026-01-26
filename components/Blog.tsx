@@ -11,25 +11,7 @@ export default function Blog() {
       title: t.blog.posts[0].title,
       date: "January 25, 2026",
       excerpt: t.blog.posts[0].excerpt,
-      slug: "/blog/from-chatting-to-programming",
-    },
-    {
-      title: t.blog.posts[1].title,
-      date: "December 15, 2024",
-      excerpt: t.blog.posts[1].excerpt,
-      slug: "#",
-    },
-    {
-      title: t.blog.posts[2].title,
-      date: "October 22, 2024",
-      excerpt: t.blog.posts[2].excerpt,
-      slug: "#",
-    },
-    {
-      title: t.blog.posts[3].title,
-      date: "September 05, 2024",
-      excerpt: t.blog.posts[3].excerpt,
-      slug: "#",
+      slug: t.blog.posts[0].slug,
     },
   ];
 
@@ -41,12 +23,12 @@ export default function Blog() {
         {posts.map((post, index) => (
           <article key={index} className="group relative flex flex-col items-start">
              <div className="flex items-center gap-x-4 text-xs">
-                <time dateTime="2024-12-15" className="text-gray-500">
+                <time dateTime="2026-01-25" className="text-gray-500">
                   {post.date}
                 </time>
              </div>
              <h3 className="mt-3 text-xl font-semibold leading-6 text-gray-900 group-hover:text-blue-600 transition-colors font-heading">
-                <Link href={post.slug}>
+                <Link href={post.slug || "#"}>
                   <span className="absolute inset-0" />
                   {post.title}
                 </Link>

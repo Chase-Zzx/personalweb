@@ -29,20 +29,9 @@ export const content = {
       read_all: "Read all posts",
       posts: [
         {
-          title: "From Chatting to Programming: Treating Prompts as Reusable Software Assets",
-          excerpt: "Why editing a single prompt is superior to multi-turn conversations, and how to overcome LLM limitations through modular thinking.",
-        },
-        {
-          title: "Understanding Large Language Models: A Beginner's Guide",
-          excerpt: "An introduction to how LLMs work, from tokenization to attention mechanisms, explained in simple terms.",
-        },
-        {
-          title: "My Journey into Product Management",
-          excerpt: "Transitioning from engineering to product management: lessons learned, challenges faced, and tips for aspiring PMs.",
-        },
-        {
-          title: "Optimizing React Performance for High-Scale Applications",
-          excerpt: "Deep dive into React.memo, useMemo, and useCallback to reduce unnecessary re-renders in complex dashboards.",
+          title: "The \"Health Check\" of AI Products: How I Build Evaluation Systems",
+          excerpt: "Fine-tuning and prompting are only 20% of the work. The real challenge lies in setting standards. A guide to building a data-driven evaluation system for RAG and Agents.",
+          slug: "/blog/ai-product-evaluation",
         }
       ]
     },
@@ -80,20 +69,9 @@ export const content = {
       read_all: "阅读所有文章",
       posts: [
         {
-          title: "从聊天到编程：将提示词视为可复用的软件资产",
-          excerpt: "为什么修改单一提示词优于多轮对话，以及如何通过模块化思维克服LLM的局限性。",
-        },
-        {
-          title: "理解大型语言模型：初学者指南",
-          excerpt: "用通俗易懂的语言介绍LLM的工作原理，从Token化到注意力机制。",
-        },
-        {
-          title: "我的产品经理转型之路",
-          excerpt: "从工程到产品管理的转型：经验教训、面临的挑战以及给有抱负的PM的建议。",
-        },
-        {
-          title: "优化大规模React应用的性能",
-          excerpt: "深入探讨React.memo、useMemo和useCallback，以减少复杂仪表板中的不必要渲染。",
+          title: "AI 产品的「体检」手记：我是如何构建评测体系的",
+          excerpt: "微调和Prompt只占工作的20%，真正的挑战在于定标准。本文分享了如何为RAG和Agent构建数据驱动的评测体系。",
+          slug: "/blog/ai-product-evaluation",
         }
       ]
     },
