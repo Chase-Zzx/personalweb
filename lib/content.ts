@@ -12,7 +12,7 @@ export const content = {
       education: "I am currently pursuing my Bachelor's degree in Computer Science at the University of Michigan.",
     },
     projects: {
-      title: "Selected Projects",
+      title: "Personal Work",
       lecnotes: {
         description: "An AI-powered platform that transforms lecture slides into comprehensive study notes. Built with Next.js and integrated with LLM APIs for intelligent content analysis and professional formatting.",
         link: "Visit Site",
@@ -22,7 +22,7 @@ export const content = {
         link: "View Code",
       },
       role_label: "Full-Stack Developer",
-      role_creator: "Creator",
+      role_creator: "Developer",
     },
     blog: {
       title: "Recent Posts",
@@ -52,7 +52,7 @@ export const content = {
       education: "我目前在密歇根大学攻读计算机科学本科学位。",
     },
     projects: {
-      title: "精选项目",
+      title: "个人作品",
       lecnotes: {
         description: "一个由AI驱动的平台，可将讲座幻灯片转化为全面的学习笔记。基于Next.js构建，集成LLM API进行智能内容分析和专业排版。",
         link: "访问网站",
@@ -62,7 +62,7 @@ export const content = {
         link: "查看代码",
       },
       role_label: "全栈开发者",
-      role_creator: "创作者",
+      role_creator: "开发者",
     },
     blog: {
       title: "最新文章",

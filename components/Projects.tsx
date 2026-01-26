@@ -19,7 +19,7 @@ export default function Projects() {
     {
       title: "Product Ad Video Generator",
       role: t.projects.role_creator,
-      date: "2024",
+      date: "2026",
       description: t.projects.ad_generator.description,
       links: [
         { name: t.projects.ad_generator.link, url: "https://github.com/Chase-Zzx/product-ad-video-generator", icon: Github },
