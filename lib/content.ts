@@ -1,14 +1,15 @@
 export const content = {
   en: {
+    name: "Zhexi Zhu",
     navbar: {
       about: "About",
       projects: "Projects",
       blog: "Blog",
     },
     intro: {
-      role: "AI Product Manager and Computer Science graduate student, passionate about leveraging AI/ML to build innovative products. Currently focusing on Generative AI applications, RAG systems, and intelligent automation.",
+      role: "AI Product Manager and Computer Science undergraduate student, passionate about AI Agents and building innovative products. Currently focusing on Generative AI applications, RAG systems, and intelligent automation.",
       experience: "Previously, I worked as an AI Product Manager at Tencent Advertising, where I built an AIGC-powered intelligent agent for short-video creation from 0 to 1. Before that, I was at Xingtubite, developing a RAG-based intelligent Q&A assistant for operations and maintenance scenarios.",
-      education: "I will receive my Master's degree in Computer Science from the University of Michigan in 2026.",
+      education: "I am currently pursuing my Bachelor's degree in Computer Science at the University of Michigan.",
     },
     projects: {
       title: "Selected Projects",
@@ -45,15 +46,16 @@ export const content = {
     }
   },
   zh: {
+    name: "朱哲兮",
     navbar: {
       about: "关于",
       projects: "项目",
       blog: "博客",
     },
     intro: {
-      role: "AI产品经理和计算机科学研究生，热衷于利用AI/ML构建创新产品。目前专注于生成式AI应用、RAG系统和智能自动化。",
+      role: "AI产品经理和计算机科学本科生，对AI Agent充满热情，热衷于构建创新产品。目前专注于生成式AI应用、RAG系统和智能自动化。",
       experience: "此前，我曾在腾讯广告担任AI产品经理，从0到1构建了用于短视频创作的AIGC智能体。在此之前，我在星图比特开发了面向运维场景的RAG智能问答助手。",
-      education: "我将于2026年获得密歇根大学的计算机科学硕士学位。",
+      education: "我目前在密歇根大学攻读计算机科学本科学位。",
     },
     projects: {
       title: "精选项目",
@@ -90,4 +92,3 @@ export const content = {
     }
   }
 };
-

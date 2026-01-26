@@ -18,7 +18,7 @@ export default function Navbar() {
           {/* Left: Name */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/" className="text-xl font-bold text-gray-900">
-              Zhexi Zhu
+              {t.name}
             </Link>
           </div>
 
