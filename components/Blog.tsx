@@ -9,7 +9,7 @@ export default function Blog() {
   const posts = [
     {
       title: t.blog.posts[0].title,
-      date: "January 25, 2026",
+      date: "August 26, 2025",
       excerpt: t.blog.posts[0].excerpt,
       slug: t.blog.posts[0].slug,
     },
@@ -24,7 +24,7 @@ export default function Blog() {
           {posts.map((post, index) => (
             <article key={index} className="group relative flex flex-col items-start">
                <div className="flex items-center gap-x-4 text-xs">
-                  <time dateTime="2026-01-25" className="text-gray-500">
+                  <time dateTime="2025-08-26" className="text-gray-500">
                     {post.date}
                   </time>
                </div>

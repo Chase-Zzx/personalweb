@@ -15,7 +15,7 @@ export default function BlogPost() {
         
         <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-24">
           <header className="mb-12">
-            <div className="text-sm text-gray-500 mb-4 font-sans uppercase tracking-wider">2026年1月25日</div>
+            <div className="text-sm text-gray-500 mb-4 font-sans uppercase tracking-wider">2025年8月26日</div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 font-heading leading-tight">
               AI 产品的「体检」手记：我是如何构建评测体系的
             </h1>
@@ -115,7 +115,7 @@ export default function BlogPost() {
       
       <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-24">
         <header className="mb-12">
-          <div className="text-sm text-gray-500 mb-4 font-sans uppercase tracking-wider">January 25, 2026</div>
+          <div className="text-sm text-gray-500 mb-4 font-sans uppercase tracking-wider">August 26, 2025</div>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6 font-heading leading-tight">
             The "Health Check" of AI Products: How I Build Evaluation Systems
           </h1>
