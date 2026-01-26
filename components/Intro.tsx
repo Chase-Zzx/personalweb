@@ -20,9 +20,12 @@ export default function Intro() {
               {t.intro.role}
             </p>
             <p>
-              {t.intro.experience}
+              {t.intro.tencent}
             </p>
             <p>
+              {t.intro.xingtu}
+            </p>
+            <p className="font-medium text-gray-900 pt-2">
               {t.intro.education}
             </p>
           </div>
