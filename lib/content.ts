@@ -7,9 +7,12 @@ export const content = {
       blog: "Blog",
     },
     intro: {
-      role: "I am Zhexi Zhu, a senior Computer Science student at the University of Michigan. My passion lies in AI Agents and building innovative products that solve complex real-world problems.",
-      tencent: "This summer at Tencent Advertising, I led the 0-to-1 build of two AI products. I developed 'Miaoxiaosi,' a conversational agent for ad creatives, designing its ReAct architecture and GraphRAG system to achieve 94% user satisfaction. I also engineered an 'Image-to-Video' pipeline using a multi-agent workflow (Director, Generation, Remix Agents), which solved the video asset shortage for merchants and drove over 3 million RMB in monthly ad spend.",
-      xingtu: "Previously at Xingtubite, I built an Agentic RAG Q&A assistant for IT operations. I implemented multi-turn retrieval strategies that boosted accuracy by 32% and utilized RAFT fine-tuning to improve response quality by 40%, successfully deploying the solution to enterprise clients.",
+      role: "I am Zhexi Zhu, a senior Computer Science student at the University of Michigan, minoring in Mathematics.",
+      tencent: "In Summer 2025, I worked at Tencent Advertising, leading the 0-to-1 build of 'Miaoxiaosi,' an intelligent Agent. I utilized ReAct and GraphRAG architectures to help merchants efficiently produce AIGC ad creatives. Additionally, I designed an automated 'Image-to-Video' workflow, effectively solving the pain point of video asset scarcity for merchants.",
+      xingtu_prefix: "In Summer 2024, I served as an AI Product Manager at ",
+      xingtu_link: "Shanghai Starbit",
+      xingtu_suffix: ", where I built an Agentic RAG intelligent assistant for IT operations. By designing multi-turn hierarchical retrieval strategies, I significantly optimized the accuracy of the system's responses.",
+      interests: "I am currently exploring independent development, with interests in multimodal AIGC applications in advertising, AI Agent applications, AI product design, and Web full-stack development.",
       education: "I am currently pursuing my Bachelor's degree in Computer Science at the University of Michigan.",
     },
     projects: {
@@ -48,9 +51,12 @@ export const content = {
       blog: "博客",
     },
     intro: {
-      role: "我叫朱哲兮，目前是密歇根大学计算机科学专业的大四学生。我对 AI Agent 充满热情，致力于将前沿技术转化为具有实际价值的创新产品。",
-      tencent: "今年暑期在腾讯广告担任 AI 产品经理期间，我负责了两款核心产品的从 0 到 1 构建。一是“妙小思智能 Agent”，我主导了其 ReAct 架构与 GraphRAG 标签体系的设计，帮助商家高效分析与制作广告素材，用户满意度达 94%。二是“图转视频”自动化链路，我设计了包含导演、生成、混剪的 Multi-Agent 工作流，解决了商家视频素材匮乏的问题，单月带动广告消耗增长超 300 万。",
-      xingtu: "此前在星图比特，我负责构建了一款面向运维场景的 Agentic RAG 智能问答助手。针对行业痛点，我设计了多轮分级检索策略，将检索准确率提升了 32%，并通过 RAFT 微调等技术显著优化了模型回答质量，成功服务多家企业客户。",
+      role: "我叫朱哲兮，目前是密歇根大学大四学生，主修计算机科学，辅修数学。",
+      tencent: "2025 年暑期，在腾讯广告部门负责“妙小思”智能 Agent 的 0-1 构建，利用 ReAct 与 GraphRAG 架构助力商家高效生产 AIGC 广告素材。同时，我设计了“图转视频”的自动化工作流，有效解决了商家视频素材匮乏的痛点。",
+      xingtu_prefix: "2024 年暑期，在",
+      xingtu_link: "上海星图比特",
+      xingtu_suffix: "担任 AI 产品经理，构建了一款面向运维场景的 Agentic RAG 智能助手，通过设计多轮分级检索策略显著优化了系统回答的准确性。",
+      interests: "正在进行独立开发的探索，兴趣包括多模态 AIGC 在广告领域的应用，AI Agent 应用，AI 产品设计以及 Web 端全栈开发。",
       education: "我目前在密歇根大学攻读计算机科学本科学位。",
     },
     projects: {

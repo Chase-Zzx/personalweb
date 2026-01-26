@@ -23,10 +23,19 @@ export default function Intro() {
               {t.intro.tencent}
             </p>
             <p>
-              {t.intro.xingtu}
+              {t.intro.xingtu_prefix}
+              <a 
+                href="https://www.gachafun.com/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-blue-600 hover:underline font-medium"
+              >
+                {t.intro.xingtu_link}
+              </a>
+              {t.intro.xingtu_suffix}
             </p>
-            <p className="font-medium text-gray-900 pt-2">
-              {t.intro.education}
+            <p>
+              {t.intro.interests}
             </p>
           </div>
         </div>
