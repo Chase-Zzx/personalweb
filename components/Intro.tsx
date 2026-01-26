@@ -1,6 +1,11 @@
+"use client";
+
 import Image from "next/image";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Intro() {
+  const { t } = useLanguage();
+
   return (
     <section id="about" className="pt-32 pb-16 md:pt-48 md:pb-32 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
@@ -12,13 +17,13 @@ export default function Intro() {
           
           <div className="text-[17px] leading-[1.6] text-gray-800 space-y-5 font-serif">
             <p>
-              I am an AI Product Manager and Computer Science graduate student, passionate about leveraging AI/ML to build innovative products. Currently focusing on Generative AI applications, RAG systems, and intelligent automation.
+              {t.intro.role}
             </p>
             <p>
-              Previously, I worked as an AI Product Manager at <span className="font-medium">Tencent Advertising</span>, where I built an AIGC-powered intelligent agent for short-video creation from 0 to 1. Before that, I was at <span className="font-medium">Xingtubite</span>, developing a RAG-based intelligent Q&A assistant for operations and maintenance scenarios.
+              {t.intro.experience}
             </p>
             <p>
-              I will receive my Master&apos;s degree in Computer Science from the <span className="font-medium">University of Michigan</span> in 2026.
+              {t.intro.education}
             </p>
           </div>
         </div>

@@ -1,22 +1,27 @@
-import { ExternalLink, Github } from "lucide-react";
+"use client";
 
-const projects = [
-  {
-    title: "LecNotes.ai",
-    role: "Full-Stack Developer",
-    date: "2025",
-    description: "An AI-powered platform that transforms lecture slides into comprehensive study notes. Built with Next.js and integrated with LLM APIs for intelligent content analysis and professional formatting.",
-    links: [
-      { name: "Visit Site", url: "https://lecnotesai.com", icon: ExternalLink },
-    ],
-  },
-];
+import { ExternalLink } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Projects() {
+  const { t } = useLanguage();
+
+  const projects = [
+    {
+      title: "LecNotes.ai",
+      role: t.projects.role_label,
+      date: "2025",
+      description: t.projects.lecnotes.description,
+      links: [
+        { name: t.projects.lecnotes.link, url: "https://lecnotesai.com", icon: ExternalLink },
+      ],
+    },
+  ];
+
   return (
     <section id="projects" className="py-16 md:py-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold text-gray-900 mb-12 tracking-tight font-heading">Selected Projects</h2>
+        <h2 className="text-3xl font-bold text-gray-900 mb-12 tracking-tight font-heading">{t.projects.title}</h2>
         
         <div className="space-y-12">
           {projects.map((project, index) => (

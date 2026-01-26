@@ -1,7 +1,16 @@
+"use client";
+
 import Link from "next/link";
-import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Twitter, Linkedin, Mail, Globe } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Navbar() {
+  const { t, language, setLanguage } = useLanguage();
+
+  const toggleLanguage = () => {
+    setLanguage(language === "en" ? "zh" : "en");
+  };
+
   return (
     <nav className="fixed top-0 w-full bg-white/90 backdrop-blur-sm z-50 border-b border-gray-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,24 +28,32 @@ export default function Navbar() {
               href="#about"
               className="border-transparent text-gray-600 hover:text-blue-600 inline-flex items-center px-1 pt-1 border-b-2 hover:border-blue-600 text-[15px] font-medium transition-colors"
             >
-              About
+              {t.navbar.about}
             </Link>
             <Link
               href="#projects"
               className="border-transparent text-gray-600 hover:text-blue-600 inline-flex items-center px-1 pt-1 border-b-2 hover:border-blue-600 text-[15px] font-medium transition-colors"
             >
-              Projects
+              {t.navbar.projects}
             </Link>
             <Link
               href="#blog"
               className="border-transparent text-gray-600 hover:text-blue-600 inline-flex items-center px-1 pt-1 border-b-2 hover:border-blue-600 text-[15px] font-medium transition-colors"
             >
-              Blog
+              {t.navbar.blog}
             </Link>
           </div>
 
-          {/* Right: Social Icons */}
+          {/* Right: Social Icons & Language Switcher */}
           <div className="flex items-center space-x-4">
+            <button
+              onClick={toggleLanguage}
+              className="flex items-center space-x-1 text-gray-600 hover:text-blue-600 transition-colors text-sm font-medium mr-2"
+            >
+              <Globe size={18} />
+              <span>{language === "en" ? "中文" : "English"}</span>
+            </button>
+            <div className="h-4 w-px bg-gray-300 mx-2 hidden sm:block"></div>
             <a href="https://github.com" target="_blank" rel="noreferrer" className="text-gray-400 hover:text-blue-500 transition-colors">
               <Github size={20} />
             </a>
@@ -55,4 +72,3 @@ export default function Navbar() {
     </nav>
   );
 }
-
