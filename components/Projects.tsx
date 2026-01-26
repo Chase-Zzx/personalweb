@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function Projects() {
@@ -14,6 +14,15 @@ export default function Projects() {
       description: t.projects.lecnotes.description,
       links: [
         { name: t.projects.lecnotes.link, url: "https://lecnotesai.com", icon: ExternalLink },
+      ],
+    },
+    {
+      title: "Product Ad Video Generator",
+      role: t.projects.role_creator,
+      date: "2024",
+      description: t.projects.ad_generator.description,
+      links: [
+        { name: t.projects.ad_generator.link, url: "https://github.com/Chase-Zzx/product-ad-video-generator", icon: Github },
       ],
     },
   ];

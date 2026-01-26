@@ -17,7 +17,12 @@ export const content = {
         description: "An AI-powered platform that transforms lecture slides into comprehensive study notes. Built with Next.js and integrated with LLM APIs for intelligent content analysis and professional formatting.",
         link: "Visit Site",
       },
+      ad_generator: {
+        description: "A Coze Skill that generates 30s+ professional product ad videos with one click. Features AI visual understanding, script generation, natural TTS, AI digital human avatar, and intelligent BGM matching.",
+        link: "View Code",
+      },
       role_label: "Full-Stack Developer",
+      role_creator: "Creator",
     },
     blog: {
       title: "Recent Posts",
@@ -63,7 +68,12 @@ export const content = {
         description: "一个由AI驱动的平台，可将讲座幻灯片转化为全面的学习笔记。基于Next.js构建，集成LLM API进行智能内容分析和专业排版。",
         link: "访问网站",
       },
+      ad_generator: {
+        description: "一键生成30秒以上专业广告视频的Coze Skill。具备智能视觉理解、AI脚本生成、自然语音合成、AI数字人口播及智能BGM匹配等功能。",
+        link: "查看代码",
+      },
       role_label: "全栈开发者",
+      role_creator: "创作者",
     },
     blog: {
       title: "最新文章",
